@@ -1,4 +1,9 @@
-## Hi there 👋
+## Hi there 👋 I am Yordanos Adane
+3rd year Software engineering student at Bahirdar university and passionate about learning Artificial Intelligence and Data Science.
+
+🌱 Currently focused on expanding my knowledge in Web development.
+
+How to reach me yordanosadane126@gmail.com
 
 <!--
 **Yordanos-Adane126/Yordanos-Adane126** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
